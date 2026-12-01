@@ -11,7 +11,8 @@ const LUOGHI = {
     punti:[
       "Volo Finnair AY1762 alle 10:40: chiusura check-in alle 09:55, in aeroporto entro le 8:30",
       "1 valigia da stiva fino a 23 kg + 1 bagaglio a mano a testa",
-      "Parcheggio dal 3 al 9: da decidere (lungo termine, esterno con navetta o accompagnamento)"
+      "Parcheggio: Parking Blu by Cobra Car Service con car valet, prenotazione 66236. Consegna e ritiro al breve sosta del Terminal 3 Arrivi: al bivio dell'aeroporto seguire Arrivi, il breve sosta è verso la fine, dopo la stazione",
+      "Chiamare 20 minuti prima: +39 06 99705998 (WhatsApp +39 393 9109572). Si paga in ufficio, contanti o carta"
     ]
   },
   rvnapt:{
@@ -135,8 +136,9 @@ const GIORNI = [
    {ora:'sera',nome:'A casa di Alessio',nota:'Documenti, bagagli, sveglia puntata. In aeroporto entro le 8:30.'},
  ]},
  {id:'g1',data:'Giovedì 3 dicembre',titolo:'Roma → Rovaniemi',zona:'In volo',mappa:true,colore:'#5b8def',
-  partenza:{ora:'08:30',nome:'Fiumicino · Terminal 1',nota:'Check-in chiude alle 09:55.'},
+  partenza:{ora:'08:10',nome:'Verso Fiumicino',nota:'Venti minuti prima di arrivare si chiama Parking Blu: l’operatore del car valet aspetta al breve sosta del Terminal 3 Arrivi.'},
   tappe:[
+   {ora:'08:30',luogo:'fco',nota:'Consegna dell’auto al valet al breve sosta T3 Arrivi (foto della carrozzeria), poi a piedi al Terminal 1. Check-in Finnair chiude alle 09:55.'},
    {ora:'10:40',nome:'Volo AY1762 Roma → Helsinki',nota:'Atterraggio alle 15:10. Scalo di 4 h 30: pranzo e passeggiata in aeroporto.'},
    {ora:'19:40',nome:'Volo AY0537 Helsinki → Rovaniemi',nota:'Atterraggio alle 21:05. Fuori ci sono probabilmente −10 °C: giacca a portata di mano.'},
    {ora:'21:05',luogo:'rvnapt',nota:'Ritiro auto al banco Alamo. Carta di credito del guidatore per il deposito.'},
@@ -191,6 +193,7 @@ const GIORNI = [
    {ora:'11:45',luogo:'rvnapt',nota:'Riconsegna auto Alamo entro le 12. Check-in chiude alle 12:30: il margine è di 45 minuti.',drive:'160 km · 2 h'},
    {ora:'13:15',nome:'Volo AY0542 Rovaniemi → Helsinki',nota:'Atterraggio alle 14:40, scalo di 45 minuti: bagaglio imbarcato fino a Roma.'},
    {ora:'15:25',nome:'Volo AY1763 Helsinki → Roma',nota:'Atterraggio a Fiumicino alle 17:55.'},
+   {ora:'18:00',luogo:'fco',nota:'Superato il ritiro bagagli, chiamata a Parking Blu: l’auto aspetta al breve sosta del Terminal 3 Arrivi, oltre le sbarre. Consegna prevista alle 18:30; controllare la carrozzeria prima di partire.'},
  ]},
 ];
 
@@ -213,8 +216,8 @@ const CHECKLIST = [
     n:'Katariina chiede di addebitare la caparra sulla stessa carta della prenotazione; il saldo si paga all’arrivo.'},
  ]},
  {gruppo:'Logistica', nota:'Le cose noiose che salvano il viaggio.', voci:[
-   {id:'log-parcheggio', t:'Parcheggio a Fiumicino dal 3 al 9', scad:'entro fine novembre',
-    n:'Lungo termine in aeroporto, parcheggio esterno con navetta, oppure farsi accompagnare. Decidere e prenotare.'},
+   {id:'log-parcheggio', t:'Parcheggio a Fiumicino dal 3 al 9: Parking Blu, car valet',
+    n:'Prenotazione 66236, targa FS028ZT. Consegna 3 dic 08:30 e ritiro 9 dic 18:30 al breve sosta del Terminal 3 Arrivi; chiamare 20 minuti prima al +39 06 99705998. Fatto.'},
    {id:'log-assicurazione', t:'Assicurazione viaggio con annullamento', scad:'subito',
     n:'Voli e Aurora Village sono entrambi non rimborsabili.'},
    {id:'log-auto', t:'Auto Alamo · documenti',
