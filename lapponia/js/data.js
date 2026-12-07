@@ -99,12 +99,12 @@ const LUOGHI = {
       "Cena tradizionale nella kammi, la capanna sami con il fuoco al centro: salmone alla fiamma e renna"
     ]
   },
-  levitours:{
-    nome:"Levi Tours · safari in motoslitta", lat:67.8050, lng:24.8055,
+  arcticpark:{
+    nome:"Arctic Circle Snowmobile Park", lat:67.8034, lng:24.7966,
     punti:[
-      "Classic Wilderness Trail: il giro in motoslitta che sostituisce quello di Ivalo",
-      "I tour del mattino non ci sono tutti i giorni: prenotare presto per il 6",
-      "Patente B per guidare; si va in due per motoslitta"
+      "Levintie 1585, ai piedi del Levi, 5 minuti dalla casa",
+      "Domenica 6, ore 21: slitta trainata da motoslitta nel buio fuori Levi",
+      "La prima aurora del viaggio l’abbiamo vista da qui"
     ]
   },
   sodankyla:{
@@ -166,7 +166,7 @@ const GIORNI = [
   tappe:[
    {ora:'mattina',luogo:'levi',nota:'Giornata senza sci: Levi con calma, nella luce corta della festa nazionale.'},
    {ora:'18:00',luogo:'saamen',nota:'Cena nella kammi sami, prenotata. Poi candele alle finestre in tutto il paese.'},
-   {ora:'21:00',nome:'Slitta trainata da motoslitta, a caccia dell’aurora',nota:'Nel buio fuori Levi, sotto le pelli nella slitta. E l’aurora è arrivata davvero: la prima del viaggio.',badge:'AURORA'},
+   {ora:'21:00',luogo:'arcticpark',nota:'Nel buio fuori Levi, sotto le pelli nella slitta. E l’aurora è arrivata davvero: la prima del viaggio.',badge:'AURORA'},
   ]},
  {id:'g5',data:'Lunedì 7 dicembre',titolo:'Verso Aurora Village',zona:'Levi → Ivalo',aurora:true,mappa:true,colore:'#3ddc97',
   partenza:{ora:'07:30',luogo:'cranberry',nota:'Check-out al buio e rotta a nord-est. 280 km via Sodankylä sulla strada principale, 3 h 15 con strada innevata: si arriva quando lì fa giorno.'},
